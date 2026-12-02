@@ -1,0 +1,16 @@
+{
+    "Ads": [
+        {
+            "on_off_ads": "on",
+            "banner_type": "admob",
+            "inters_type": "admob",
+            "open_type": "admob",
+            "admob_banner": "ca-app-pub-3940256099942544/2435281174",
+            "admob_inters": "ca-app-pub-3940256099942544/4411468910",
+            "admob_open": "ca-app-pub-3940256099942544/5575463023",
+            "inters_counter": 3,
+            "inters_cooldown": 60,
+            "open_to_inters_cooldown": 60
+        }
+    ]
+}
